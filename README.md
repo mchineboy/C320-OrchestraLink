@@ -8,11 +8,17 @@
 
 *Actual NTSC x64sc output from the diagnostic program. The last byte is a test marker.*
 
+## Phase 2 hardware
+
+[KiCad projects and circuit notes](hardware/README.md) · [Schematic PDF](hardware/C320-RevA.pdf) · [Two-machine BOM](hardware/C320-RevA-BOM.csv)
+
+Revision A uses one Pico H hub and two identical floating, battery-powered user-port adapters. Each adapter isolates eight data bits, the strobe and the reverse timing channel. All three arm jumpers start open.
+
 ## What works today
 
 The original seven-machine VICE performance of Thomas Tallis’s *Spem in alium* used 40 of 42 oscillators. This repository starts the physical implementation with a new single-SID diagnostic, a capture verifier, a timing model and a procedure for measuring two machines. The existing concert player, third-party scores, media and ROMs are outside this distribution.
 
-**Hardware status** is pre-prototype. The user-port circuits, synchronization accuracy and audio path still need bench validation. Do not cross-wire computers or attach a bare microcontroller to a user port.
+**Hardware status** is schematic review. The user-port circuits, synchronization accuracy and audio path still need bench validation. Do not cross-wire computers or attach a bare microcontroller to a user port.
 
 ## Run locally
 

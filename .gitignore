@@ -8,3 +8,7 @@ __pycache__/
 *.wav
 *.prg
 print.dump
+*.kicad_prl
+*-backups/
+*.lck
+~*.kicad_sch.lck
