@@ -16,15 +16,15 @@ build/raster-%.prg: firmware/probe.s firmware/c64.cfg
 	ld65 -C firmware/c64.cfg -o $@ $@.o
 
 test:
-	$(PYTHON) -m unittest discover -s tests -v
+	"$(PYTHON)" -m unittest discover -s tests -v
 
 vice: all
-	$(PYTHON) tools/vice.py
+	"$(PYTHON)" tools/vice.py
 
 budget:
-	$(PYTHON) tools/budget.py
+	"$(PYTHON)" tools/budget.py
 
 .PHONY: cpu
 cpu: all
-	$(PYTHON) -c "import py65"
-	$(PYTHON) -m unittest discover -s tests -v
+	"$(PYTHON)" -c "import py65"
+	"$(PYTHON)" -m unittest discover -s tests -v
