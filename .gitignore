@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.bus
+*.mid
+*.wav
+*.prg
+print.dump
